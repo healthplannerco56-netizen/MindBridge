@@ -1,1 +1,1 @@
-# MindBridge
+# mindbridgeai
